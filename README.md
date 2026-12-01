@@ -37,8 +37,10 @@ Ten unittest methods cover normal and edge cases plus 400 seeded randomized comp
 ## AI code evaluation application
 Use brute-force reference answers on small inputs to detect incorrect optimized solutions. Test empty inputs, duplicates, invalid dimensions and unreachable states. Compare runtime growth rather than inferring complexity from one timing. This project does not itself call or evaluate an LLM.
 
-## Provenance
-The project concept was inspired by https://github.com/raushanonig-stack/algorithmic-problem-solving. Implementations, tests and documentation were generated separately with ChatGPT assistance; no source code from that repository was reused.
+## Project Methodology
 
+The project explores algorithmic problem-solving through efficient Python implementations, systematic correctness validation, randomized testing, edge-case analysis, and computational performance benchmarking.
+
+The focus is on developing reliable solutions, understanding time and space complexity, and identifying logical failures under diverse input conditions.
 ## Next contribution
 Implement a sliding-window maximum using a monotonic deque, add randomized checks against a brute-force baseline, and document its time and space complexity.
