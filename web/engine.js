@@ -1,3 +1,4 @@
+(function(){
 "use strict";
 const catalog=[
 {id:"binary_search",name:"Binary search",group:"Search",time:"O(log n)",space:"O(1)",input:{values:[1,3,5,7,9,11,13,15,17],target:11},description:"Find the first occurrence in a sorted array."},
@@ -25,3 +26,5 @@ else if(id==="dijkstra"){const {graph:g,source:s}=p;requireThat(g&&typeof g==="o
 else if(id==="matrix_multiply"){const {a,b}=p;requireThat(matrix(a)&&matrix(b)&&a[0].length===b.length,"Use compatible nonempty integer matrices up to 12×12.");result=a.map(()=>b[0].map(()=>0));add("Allocate output matrix.",[],[],{a,b,output:result});for(let i=0;i<a.length;i++)for(let j=0;j<b[0].length;j++){result[i][j]=a[i].reduce((s,x,k)=>s+x*b[k][j],0);add("Compute row "+i+" × column "+j+".",[],[],{row:i,column:j,output:result})}add("Return product matrix.",[],[],{result})}
 else throw Error("Unknown algorithm.");return {result,steps}}
 if(typeof module!=="undefined")module.exports={catalog,trace};else globalThis.AlgoEngine={catalog,trace};
+
+})();
